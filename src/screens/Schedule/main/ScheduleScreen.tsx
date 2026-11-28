@@ -112,7 +112,7 @@ function ScheduleScreen() {
           <LinkButton
             variant="youtube"
             icon={youtubeIcon}
-            href="https://www.youtube.com/@VLC-Games"
+            href="https://www.youtube.com/@darkliondecopas9999"
             disabled={!isYoutubeLive}
           >
             YouTube
