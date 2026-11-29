@@ -19,18 +19,16 @@ const match = (
 ): BracketNode => ({ group, status, feeders: [first, second] });
 
 export const BRACKET: BracketNode = match(
-  null,
+  4,
   match(
     4,
     match(5, team(1, "eliminated"), team(5, "eliminated"), "eliminated"),
-    match(4, team(2, "eliminated"), team(4)),
-    "next"
+    match(4, team(2, "eliminated"), team(4))
   ),
   match(
     3,
     match(3, team(3), team(6, "eliminated")),
-    match(7, team(7, "eliminated"), team(8, "eliminated"), "eliminated"),
-    "next"
+    match(7, team(7, "eliminated"), team(8, "eliminated"), "eliminated")
   )
 );
 

@@ -30,7 +30,7 @@ function StartScreen() {
         <img src={xLogo} alt="Mega Man X" className="logo" />
         <p className="subtitle">{t("start.subtitle")}</p>
         <p className="credits">{t("start.credits")}</p>
-        <CountdownTimer timeLeft={timeLeft} />
+       {/* <CountdownTimer timeLeft={timeLeft} /> */}
 
         <button
           className="x-btn"
