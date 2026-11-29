@@ -1,15 +1,14 @@
 import { useNavigate } from "react-router-dom";
-import { useCountDown } from "../../hooks/useCountDown";
 import DiscordButton from "../../components/DiscordButton";
 import xLogo from "../../assets/Xlogo.png";
-import CountdownTimer from "../../components/CountdownTimer";
+
 import RulesModal from "./modal/RulesModal";
 import { useLanguage } from "../../i18n/useLanguage";
 import "./StartScreen.css";
 
 function StartScreen() {
   const navigate = useNavigate();
-  const timeLeft = useCountDown();
+
   const { t } = useLanguage();
 
   return (

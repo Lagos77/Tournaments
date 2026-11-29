@@ -10,7 +10,7 @@ import tiktokIcon from "../../../assets/tiktok.svg";
 import background from "../../../assets/schedule.png";
 import MatchDialog from "../dialog/MatchDialog";
 import TournamentBracket from "../bracket/TournamentBracket";
-import { BRACKET, LOSERS_BRACKET } from "../bracket/bracketData";
+import { BRACKET } from "../bracket/bracketData";
 import type { Match } from "../../../components/matches";
 import {
   toGroups,
